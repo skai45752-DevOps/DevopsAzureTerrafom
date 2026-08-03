@@ -12,5 +12,10 @@ rg1 = {
         name = "rg-shakti"
         location = "central india"
 }
+"rg4" = {
+        name = "rg-krishna"
+        location = "central india"
+}
+
 
 }
